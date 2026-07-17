@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Ishu! ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Landing Page -->
+    <div id="landing-page" class="main-wrapper">
+        <div class="glass-container">
+            <h1>For Someone Very Special... 💖</h1>
+            <div id="countdown-box">
+                <p class="magic-text">The Magic Begins In:</p>
+                <div id="timer">
+                    <div class="time-block"><span id="days">00</span><p>Days</p></div>
+                    <div class="time-block"><span id="hours">00</span><p>Hours</p></div>
+                    <div class="time-block"><span id="minutes">00</span><p>Mins</p></div>
+                    <div class="time-block"><span id="seconds">00</span><p>Secs</p></div>
+                </div>
+            </div>
+            <button id="surprise-btn">Click For Surprise! 🎉</button>
+        </div>
+    </div>
+
+    <!-- Custom Notification Popup -->
+    <div id="custom-toast" class="toast hidden"></div>
+
+    <!-- Password Popup Screen -->
+    <div id="password-screen" class="password-overlay hidden">
+        <div class="password-box">
+            <h3>Enter 6-Digit Secret Code 🔒</h3>
+            <p>Sirf hum dono hi jante hain...</p>
+            <input type="password" id="secret-pass" maxlength="6" placeholder="******" autocomplete="off">
+            <button id="submit-pass-btn">Unlock Love ❤️</button>
+        </div>
+    </div>
+
+    <!-- Heart Animation Container -->
+    <div id="heart-animation-zone" class="hidden">
+        <div class="broken-heart left-heart">💔</div>
+        <div class="broken-heart right-heart">💔</div>
+        <div class="joined-heart hidden">❤️</div>
+    </div>
+
+    <!-- Ultimate Swag Finale Screen -->
+    <div id="swag-finale-screen" class="hidden">
+        <!-- Lightning Flash Layer -->
+        <div id="lightning-flash"></div>
+        
+        <!-- Main Swag Stage -->
+        <div class="swag-container">
+            <div class="emoji-wrapper">
+                <!-- Swag Emoji -->
+                <div class="swag-emoji">😎</div>
+                <!-- Weapons/Items via Lightning -->
+                <div id="knife-hand" class="item hidden">🔪</div>
+            </div>
+            
+            <!-- Table with Cake -->
+            <div id="cake-table" class="table-area hidden">
+                <div class="cake-emoji">🎂</div>
+                <div class="table-surface"></div>
+            </div>
+
+            <!-- Typing Greeting Box -->
+            <div id="typing-box" class="typing-text-container"></div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Surprise Screen -->
+    <div id="surprise-screen" class="hidden">
+        <audio id="birthday-song" src="song.mp3" loop></audio>
+        <audio id="pop-sound" src="pop.mp3"></audio>
+        
+        <div id="fullscreen-gallery"></div>
+        
+        <div id="video-wrapper" class="hidden">
+            <h2 class="bawal-text">Happy Birthday Ishu! 🎂✨</h2>
+            <video id="gallery-video" src="video1.mp4" width="100%" height="auto" muted></video>
+            <p class="love-letter">Birthday tak thora sabar rakho mery jan 😉</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
